@@ -25,7 +25,8 @@ cmp enwik9 enwik9_v5.dec && echo "EXACT MATCH"
 
 - **Size:** 157,259,710 bytes (15.73% of original / 1.258 bpb)
 - **Encode time:** 55m 03s (3,302.77s) on an i5-4570T (single-threaded)
-- **Decode + `cmp`:** running now, will update once it finishes
+- **Decode time:** 48m 46s (2,925.96s)
+- **Verification (`cmp`):** `EXACT MATCH` (1,000,000,000 bytes, lossless)
 
 ## License
 
