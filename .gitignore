@@ -1,0 +1,19 @@
+# Datasets and outputs
+enwik9
+enwik9.zip
+*.orb
+*.dec
+*.log
+*.pid
+
+# Compiled binaries
+v1
+v2
+v3
+v4
+v5
+orbit
+a.out
+
+# OS files
+.DS_Store
