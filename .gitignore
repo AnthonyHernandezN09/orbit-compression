@@ -1,9 +1,14 @@
-# Datasets and outputs
+# Datasets, slices, and archives
 enwik9
 enwik9.zip
+0-50
+350-550
+*.bin
 *.orb
+*.cbl
 *.dec
 *.log
+*.stderr
 *.pid
 
 # Compiled binaries
@@ -13,6 +18,7 @@ v3
 v4
 v5
 orbit
+bin_*
 a.out
 
 # OS files
